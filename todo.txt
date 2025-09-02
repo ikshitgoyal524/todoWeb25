@@ -1,0 +1,5 @@
+running
+walking
+washing
+reading
+play chess
